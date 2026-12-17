@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "accounting-and-taxation",
+    "title": "Accounting & Taxation",
+    "short": "Simplify your back office, maximise tax benefits and stay compliant.",
+    "description": "Working with specialized SME business accountants such as GPR Accountants allows you to simplify and streamline your back office, maximize tax benefits and returns whilst remaining 100% compliant.",
+    "image": "/images/advisor-at-desk.png"
+  },
+  {
+    "slug": "business-consulting",
+    "title": "Business Consulting",
+    "short": "Practical, jargon-free support to move your business forward.",
+    "description": "GPR Accountants offers experienced and insightful business consulting solutions to unblock barriers to business growth. Our aim is to bring your business vision to fruition. Our business consulting method is sensible and jargon-free, and our business coaching is centred on providing you hands-on help, not shonky pop psychology.",
+    "image": "/images/advisory-meeting.png"
+  },
+  {
+    "slug": "ndis-plan-management",
+    "title": "NDIS Plan Management",
+    "short": "Reliable plan management that gives participants choice and control.",
+    "description": "We provide professional and reliable NDIS Plan Management services, helping participants navigate their funding with ease and confidence. Our experienced team ensures timely processing of invoices, budget tracking, and financial reporting, allowing you to maximize your NDIS plan without the stress of financial administration.\n\nWith our support, you maintain choice and control over your funds while we handle the complexities of payments and compliance. Partner with us for a seamless, transparent, and hassle-free plan management experience.",
+    "image": "/images/gpr-mission.png"
+  },
+  {
+    "slug": "pro-active-tax",
+    "title": "Proactive Tax Planning",
+    "short": "Plan ahead to manage tax and improve your bottom line.",
+    "description": "More than just tax agents, we provide expert advice on how SME’s can plan ahead to minimize their tax liability and improve the bottom line.",
+    "image": "/images/construction-business.png"
+  },
+  {
+    "slug": "company-secretarial",
+    "title": "Company Secretarial",
+    "short": "Support with company administration and ASIC obligations.",
+    "description": "We provide your business with secretarial services that are required to be fulfilled under Corporation Act 2001. This includes expert advice and practical assistance to businesses, companies, and their boards to manage your ASIC obligations.",
+    "details": [
+      "Registering a business",
+      "Maintaining business currency",
+      "Changing business details including company name, address, ownership etc.",
+      "Deregistration of business.",
+      "Transfer of business ownership."
+    ],
+    "image": "/images/education-business.png"
+  },
+  {
+    "slug": "smsf",
+    "title": "Self-Managed Super Funds (SMSF)",
+    "short": "SMSF setup and annual tax compliance support.",
+    "description": "You must lodge an SMSF Annual Return every year. An SMSF Return reports income, contributions, levies and regulatory information to the ATO – all of this is required by law.\n\nWe help you to set up SMSF & Annual Taxation compliance.",
+    "image": "/images/medical-practice.png"
+  }
+]
