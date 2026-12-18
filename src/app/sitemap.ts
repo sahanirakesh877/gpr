@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://probizadvisors.com.au";
+  const base = "https://www.gpraccountants.com.au";
   const pages = [
     { path: "", priority: 1 },
     { path: "/services", priority: 0.9 },

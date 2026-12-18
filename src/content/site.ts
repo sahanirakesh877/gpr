@@ -3,9 +3,9 @@ import serviceData from "./services.json";
 export const site = {
   name: "GPR Accountants",
   description: "Accountants and business advisors supporting Melbourne small and medium businesses.",
-  phone: "03 9112 3858",
-  phoneHref: "+61391123858",
-  email: "info@probizadvisors.com.au",
+  phone: "+61 416 807 146",
+  phoneHref: "+61416807146",
+  email: "info@gpraccountants.com.au",
   address: "Office 8, 95 Bell Street, Coburg VIC 3058, Australia",
   copyright: "Copyright 2026. All rights reserved.",
   mission: "Our mission is to support clients in reaching their goals and strategically growing, protecting, and optimizing their wealth in an ever-evolving economic landscape.",
@@ -19,10 +19,10 @@ export const services: Service[] = serviceData;
 
 export const industries = ["Medical practitioners and specialists", "Building and construction", "Service stations", "Education providers"];
 export const locations = [
-  { name: "Melbourne", address: "Office 8, 95 Bell Street, Coburg VIC 3058", phone: "03 9112 3858" },
-  { name: "Tasmania", address: "79 Crosby Road, Rosetta TAS 7010", phone: "03 9112 3858" },
-  { name: "Nepal", address: "9 Devnagar Margha, Nagarjun Municipality, Kathmandu", phone: "09779851189255" },
-  { name: "Darwin", address: "15/16 Charlton Ct, Woolner NT 0810", phone: "03 9112 3858" },
+  { name: "Melbourne", address: "Office 8, 95 Bell Street, Coburg VIC 3058", phone: "+61 416 807 146" },
+  { name: "Tasmania", address: "79 Crosby Road, Rosetta TAS 7010", phone: "+61 416 807 146" },
+  { name: "Nepal", address: "9 Devnagar Margha, Nagarjun Municipality, Kathmandu", phone: "+61 416 807 146" },
+  { name: "Darwin", address: "15/16 Charlton Ct, Woolner NT 0810", phone: "+61 416 807 146" },
 ];
 
 export const clientSectors = ["Agriculture and farming", "Community and religious based organizations", "Engineering services", "Facility services", "Finance brokers", "Foreign companies", "Hairdressing", "High net worth individuals", "Import/export", "Lawyers and professionals", "Manufacturing and wholesaling", "Migration and education", "Not-for-profit organizations", "Transport and logistics", "Travel and tourism", "Hospitality"];

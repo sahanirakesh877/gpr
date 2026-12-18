@@ -5,11 +5,13 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { services, site } from "@/content/site";
 
+const siteUrl = "https://www.gpraccountants.com.au";
+
 const inter = localFont({ src: "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2", display: "swap", variable: "--font-inter", weight: "100 900" });
 const manrope = localFont({ src: "../../node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2", display: "swap", variable: "--font-manrope", weight: "200 800" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://probizadvisors.com.au"),
+  metadataBase: new URL(siteUrl),
   title: { default: "GPR Accountants | Accountants & Business Advisors", template: "%s | GPR Accountants" },
   description: "Accounting, taxation and business consulting for Melbourne small and medium businesses. Based in Coburg, Victoria.",
   alternates: { canonical: "/" },
@@ -37,11 +39,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     "@graph": [
       {
         "@type": "AccountingService",
-        "@id": "https://probizadvisors.com.au/#accounting-service",
+        "@id": `${siteUrl}/#accounting-service`,
         name: site.name,
-        url: "https://probizadvisors.com.au/",
-        image: "https://probizadvisors.com.au/images/gpr-home-hero.png",
-        logo: "https://probizadvisors.com.au/logos/logo-transparent.png",
+        url: `${siteUrl}/`,
+        image: `${siteUrl}/images/gpr-home-hero.png`,
+        logo: `${siteUrl}/logos/logo-transparent.png`,
         telephone: site.phoneHref,
         email: site.email,
         address: {
@@ -62,18 +64,18 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               "@type": "Service",
               name: service.title,
               description: service.short,
-              url: `https://probizadvisors.com.au/services#${service.slug}`,
+              url: `${siteUrl}/services#${service.slug}`,
             },
           })),
         },
       },
       {
         "@type": "WebSite",
-        "@id": "https://probizadvisors.com.au/#website",
-        url: "https://probizadvisors.com.au/",
+        "@id": `${siteUrl}/#website`,
+        url: `${siteUrl}/`,
         name: site.name,
         inLanguage: "en-AU",
-        publisher: { "@id": "https://probizadvisors.com.au/#accounting-service" },
+        publisher: { "@id": `${siteUrl}/#accounting-service` },
       },
     ],
   };

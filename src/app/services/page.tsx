@@ -39,7 +39,7 @@ export default function ServicesPage() {
       {services.map((service, index) => <article className={`service-showcase${index % 2 ? " is-reversed" : ""}`} id={service.slug} key={service.slug}>
         <div className="service-showcase-visual">
           <div className="service-showcase-image">
-            <Image src={service.image} alt={`GPR Accountants ${service.title.toLowerCase()} service`} fill quality={90} sizes="(max-width: 800px) 100vw, 48vw" />
+            <Image src={service.image} alt={`GPR Accountants ${service.title.toLowerCase()} service`} fill unoptimized sizes="(max-width: 800px) 100vw, 48vw" />
           </div>
           <span className="service-visual-index">0{index + 1}</span>
           <span className="service-visual-caption">GPR ACCOUNTANTS <i /> {service.title.toUpperCase()}</span>
